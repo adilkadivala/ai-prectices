@@ -1,0 +1,11 @@
+Adil Kadival is a Full-Stack Software Engineer selected for Google Summer of Code 2025.and contributed to Open Technologies Alliance, building MyUni - a university management system.MyUni serves multiple roles: students, faculty, and administrators.He built RESTful APIs using Express.js and TypeScript with authentication and role-based access control.He optimized PostgreSQL queries using Prisma ORM, reducing API response time by 30%.He implemented Docker containerization and CI/CD pipelines, reducing deployment time by 85%.He has 30+ merged pull requests from international collaboration.
+
+His technical skills include JavaScript, TypeScript, React.js, Next.js, Node.js, Express.js, PostgreSQL, MongoDB, Docker, AWS EC2, and Prisma ORM.
+
+He built Open-fix, a full-stack hackathon project that uses Groq AI to solve GitHub issues step by step.
+
+He built TaskFlow, a task management platform with Auth0, WebSocket chat, and ShadCN UI.
+
+He built Finance, a secure finance management platform using Next.js, Neon database, and Drizzle ORM.
+
+He is pursuing BCA from Smt B.K. Mehta IT Center, Palanpur, affiliated with HNGU, graduating July 2026.

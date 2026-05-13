@@ -1,0 +1,480 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=e2] [cursor=pointer]
+      - link "Accessibility help" [ref=e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en-IN
+      - link "Accessibility feedback" [ref=e4] [cursor=pointer]
+  - generic [ref=e9]:
+    - search [ref=e10]:
+      - generic [ref=e13]:
+        - link "Go to Google Home" [ref=e14] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&ictx=0&sa=X&ved=0ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQpYkNCAs
+          - img "Go to Google Home" [ref=e15]
+        - generic [ref=e20]:
+          - combobox "Search" [ref=e23]: current price of gold current price of gold
+          - generic [ref=e24]:
+            - button "Clear" [ref=e26] [cursor=pointer]:
+              - img [ref=e28]
+            - generic [ref=e31]:
+              - button "Search by voice" [ref=e32] [cursor=pointer]:
+                - img [ref=e33]
+              - button "Search by image" [ref=e35] [cursor=pointer]:
+                - img [ref=e36]
+        - button "Search" [ref=e38] [cursor=pointer]:
+          - img [ref=e41]
+    - generic [ref=e43]:
+      - button "Settings" [ref=e45] [cursor=pointer]:
+        - img [ref=e48]
+      - generic [ref=e51]:
+        - button "Google apps" [ref=e53] [cursor=pointer]:
+          - img [ref=e54]
+        - link "Sign in" [ref=e58] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3Dcurrent%2Bprice%2Bof%2Bgold%26sca_esv%3D3b16fbb1763a23f5%26source%3Dhp%26ei%3DzF33aeqZI7uO2roP_sLg6Ac%26iflsig%3DAFdpzrgAAAAAafdr3J-AXgoZJEBBvWuKw3usHwH8EAY1%26ved%3D0ahUKEwjqr4uYrJ2UAxU7h1YBHX4hGH0Q4dUDCBw%26uact%3D5%26oq%3Dcurrent%2Bprice%2Bof%2Bgold%26gs_lp%3DEgdnd3Mtd2l6IhVjdXJyZW50IHByaWNlIG9mIGdvbGRID1AAWABwAHgAkAEAmAEAoAEAqgEAuAEDyAEA-AEBmAIAoAIAmAMAkgcAoAcAsgcAuAcAwgcAyAcAgAgB%26sclient%3Dgws-wiz%26sei%3D0133ae3qNOq52roP--egkAQ&ec=futura_srp_og_si_72236_p
+  - generic [ref=e60]:
+    - navigation [ref=e66]:
+      - generic [ref=e72]:
+        - list [ref=e73]:
+          - listitem [ref=e74]:
+            - link "AI Mode" [ref=e77] [cursor=pointer]:
+              - /url: /search?q=current+price+of+gold&sca_esv=3b16fbb1763a23f5&udm=50&source=hp&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3o6iwGk6Iv1tRbZIBNIVs-4GJXYeB3CBxAjmqru39VzqlQ1jGNPeriJvZP9_DmYisitikYPmetev2AlC1Na9YxxHCrmLbcye1p3uthC_0fGGnfEhQv2LDAHIoSUOtK0k37BFEXG1Uy0m-DpY47JbVAbtcffIx0gE_QOpMdoWCBSMOxad4w&aep=1&ntc=1&sa=X&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQ2J8OegQIExAD
+              - generic [ref=e80]: AI Mode
+          - listitem [ref=e81]:
+            - link "All" [disabled] [ref=e82]:
+              - generic [ref=e84]: All
+          - listitem [ref=e85]:
+            - link "Images" [ref=e86] [cursor=pointer]:
+              - /url: /search?sca_esv=3b16fbb1763a23f5&udm=2&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3o6iwGk6Iv1tRbZIBNIVs-4GJXYeB3CBxAjmqru39VzqlQ1jGNPeriJvZP9_DmYisitikYPmetev2AlC1Na9YxxHCrmLbcye1p3uthC_0fGGnfEhQv2LDAHIoSUOtK0k37BFEXG1Uy0m-DpY47JbVAbtcffIx0gE_QOpMdoWCBSMOxad4w&q=current+price+of+gold&sa=X&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQtKgLegQIGRAB
+              - generic [ref=e88]: Images
+          - listitem [ref=e89]:
+            - link "Shopping" [ref=e90] [cursor=pointer]:
+              - /url: /search?sca_esv=3b16fbb1763a23f5&udm=28&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3o6iwGk6Iv1tRbZIBNIVs-4GJXYeB3CBxAjmqru39VzqlQ1jGNPeriJvZP9_DmYisitikYPmetev2AlC1Na9YxxHCrmLbcye1p3uthC_0fGGnfEhQv2LDAHIoSUOtK0k37BFEXG1Uy0m-DpY47JbVAbtcffIx0gE_QOpMdoWCBSMOxad4w&q=current+price+of+gold&ved=1t:220175&ictx=111
+              - generic [ref=e92]: Shopping
+          - listitem [ref=e93]:
+            - link "News" [ref=e94] [cursor=pointer]:
+              - /url: /search?sca_esv=3b16fbb1763a23f5&q=current+price+of+gold&tbm=nws&source=lnms&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3o6iwGk6Iv1tRbZIBNIVs-4GJXYeB3CBxAjmqru39VzqlQ1jGNPeriJvZP9_DmYisitikYPmetev2AlC1Na9YxxHCrmLbcye1p3uthC_0fGGnfEhQv2LDAHIoSUOtK0k37BFEXG1Uy0m-DpY47JbVAbtcffIx0gE_QOpMdoWCBSMOxad4w&sa=X&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQ0pQJegQIFxAB
+              - generic [ref=e96]: News
+          - listitem [ref=e97]:
+            - link "Forums" [ref=e98] [cursor=pointer]:
+              - /url: /search?sca_esv=3b16fbb1763a23f5&udm=18&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3o6iwGk6Iv1tRbZIBNIVs-4GJXYeB3CBxAjmqru39VzqlQ1jGNPeriJvZP9_DmYisitikYPmetev2AlC1Na9YxxHCrmLbcye1p3uthC_0fGGnfEhQv2LDAHIoSUOtK0k37BFEXG1Uy0m-DpY47JbVAbtcffIx0gE_QOpMdoWCBSMOxad4w&q=current+price+of+gold&sa=X&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQs6gLegQIFhAB
+              - generic [ref=e100]: Forums
+          - listitem [ref=e101]:
+            - link "Videos" [ref=e102] [cursor=pointer]:
+              - /url: /search?sca_esv=3b16fbb1763a23f5&udm=7&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3o6iwGk6Iv1tRbZIBNIVs-4GJXYeB3CBxAjmqru39VzqlQ1jGNPeriJvZP9_DmYisitikYPmetev2AlC1Na9YxxHCrmLbcye1p3uthC_0fGGnfEhQv2LDAHIoSUOtK0k37BFEXG1Uy0m-DpY47JbVAbtcffIx0gE_QOpMdoWCBSMOxad4w&q=current+price+of+gold&sa=X&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQtKgLegQIFRAB
+              - generic [ref=e104]: Videos
+          - listitem [ref=e105]:
+            - button "More filters" [ref=e106] [cursor=pointer]:
+              - generic "More filters" [ref=e107]:
+                - generic [ref=e108]:
+                  - generic [ref=e109]: More
+                  - img [ref=e111]
+        - button "Tools" [ref=e114] [cursor=pointer]:
+          - generic [ref=e116]:
+            - generic [ref=e117]: Tools
+            - img [ref=e119]
+    - heading "Search Results" [level=1] [ref=e121]
+    - generic [ref=e126]:
+      - generic [ref=e145]:
+        - generic [ref=e149]:
+          - generic [ref=e151]:
+            - generic [ref=e153]:
+              - generic [ref=e154]:
+                - img [ref=e155]
+                - heading "AI Overview" [level=2] [ref=e157]
+              - generic [ref=e159]:
+                - button "Change language to Hindi" [ref=e160] [cursor=pointer]:
+                  - generic [ref=e162]: ગુજરાતી
+                - button "Listen" [ref=e164]:
+                  - img [ref=e169] [cursor=pointer]
+              - button "About this result" [ref=e174]:
+                - img [ref=e176]
+            - generic [ref=e205]:
+              - text: As of May 3, 2026, the price of 24-karat gold in India is approximately ₹15,026 to ₹15,093 per gram, while 22-karat gold is around ₹13,835 to ₹13,875 per gram. Globally, the live spot price is around $4,615 per ounce.
+              - generic [ref=e207]:
+                - link "Monex Precious Metals (+2) - View related links" [ref=e208] [cursor=pointer]:
+                  - /url: https://www.monex.com/gold-prices/#:~:text=Table_title:%20Live%20Gold%20Spot%20Prices%20Table_content:%20header:,%7C%20Today:%20$148%2C372.25%20%7C%20Change:%20%2D514.40%20%7C
+                - button "Monex Precious Metals (+2) - View related links" [disabled] [ref=e209]:
+                  - generic [ref=e211]:
+                    - generic [ref=e212]: Monex Precious Metals
+                    - generic [ref=e213]: "+2"
+          - progressbar [ref=e219]
+        - button "Show more AI Overview" [ref=e243]:
+          - generic [ref=e245] [cursor=pointer]:
+            - generic [ref=e246]: Show more
+            - img [ref=e248]
+      - main [ref=e251]:
+        - generic [ref=e255]:
+          - generic [ref=e263]:
+            - generic [ref=e264]: 10g of 24k gold (99.9%) in Ahmedabad is
+            - generic [ref=e265]: 1,54,030.00 Indian Rupee
+            - generic [ref=e266]:
+              - text: 2 May, 11:48 am IST ·
+              - link "Disclaimer" [ref=e268] [cursor=pointer]:
+                - /url: https://www.google.com/intl/en-IN/googlefinance/disclaimer
+            - generic [ref=e269]:
+              - combobox [ref=e270]:
+                - option "Ahmedabad" [selected]
+                - option "Amritsar"
+                - option "Bengaluru"
+                - option "Bhopal"
+                - option "Chennai"
+                - option "Coimbatore"
+                - option "Delhi, India"
+                - option "Faridabad"
+                - option "Gurugram"
+                - option "Hyderabad"
+                - option "Jaipur"
+                - option "Kanpur"
+                - option "Kochi"
+                - option "Kolkata"
+                - option "Lucknow"
+                - option "Madurai"
+                - option "Meerut"
+                - option "Mumbai"
+                - option "Visakhapatnam"
+              - generic:
+                - img
+            - generic [ref=e271]:
+              - group [ref=e273]:
+                - button [ref=e275] [cursor=pointer]:
+                  - generic [ref=e278]: 5D
+                - button [ref=e280] [cursor=pointer]:
+                  - generic [ref=e283]: 1M
+                - button [ref=e285] [cursor=pointer]:
+                  - generic [ref=e288]: 1Y
+                - button [ref=e290] [cursor=pointer]:
+                  - generic [ref=e292]: Max
+              - generic [ref=e297]:
+                - generic [ref=e298]:
+                  - generic [ref=e299]: 1,52,000
+                  - generic [ref=e300]: 1,54,000
+                  - generic [ref=e301]: 1,56,000
+                  - generic [ref=e302]: 1,58,000
+                  - img [ref=e303]
+                - img [ref=e306]
+                - generic [ref=e310]:
+                  - generic [ref=e311]: 11 Apr
+                  - generic [ref=e312]: 22 Apr
+                  - generic [ref=e313]: 2 May
+                  - img [ref=e314]
+          - generic [ref=e318]:
+            - heading "Web results" [level=2] [ref=e319]
+            - generic [ref=e320]:
+              - generic [ref=e323]:
+                - link "Gold Rate Today (3 May 2026), Gold Price in India Goodreturns https://www.goodreturns.in › gold-rates" [ref=e325] [cursor=pointer]:
+                  - /url: https://www.goodreturns.in/gold-rates/
+                  - heading "Gold Rate Today (3 May 2026), Gold Price in India" [level=3] [ref=e326]
+                  - generic [ref=e331]:
+                    - generic [ref=e333]: Goodreturns
+                    - generic [ref=e335]: https://www.goodreturns.in › gold-rates
+                - button "About this result" [ref=e336] [cursor=pointer]:
+                  - img [ref=e339]
+              - generic [ref=e342]:
+                - generic [ref=e343]:
+                  - text: Today's gold price in India stands at
+                  - emphasis [ref=e344]: ₹15,093 per gram for 24 karat gold
+                  - text: (99.9% purity), ₹13,835 per gram for 22 karat gold (91.6% purity), and ₹11,320 per ...
+                - link "Read more" [ref=e345] [cursor=pointer]:
+                  - /url: https://www.goodreturns.in/gold-rates/#:~:text=Today's%20gold%20price%20in%20India,karat%20gold%20(91.6%25%20purity)%2C%20and
+          - generic [ref=e349]:
+            - generic [ref=e352]:
+              - link "Gold Rates in India Today - LIVE Gold Price in India Groww https://groww.in › gold-rates" [ref=e354] [cursor=pointer]:
+                - /url: https://groww.in/gold-rates
+                - heading "Gold Rates in India Today - LIVE Gold Price in India" [level=3] [ref=e355]
+                - generic [ref=e360]:
+                  - generic [ref=e362]: Groww
+                  - generic [ref=e364]: https://groww.in › gold-rates
+              - button "About this result" [ref=e365] [cursor=pointer]:
+                - img [ref=e368]
+            - generic [ref=e372]:
+              - text: Check
+              - emphasis [ref=e373]: live 22 & 24 carat gold rates in India today
+              - text: for 1 gram to 12 grams. Track current trends and last 10 days historical gold price in India at Groww.
+          - generic [ref=e377]:
+            - generic [ref=e380]:
+              - link "Gold Price/Rate Live Moneycontrol.com https://www.moneycontrol.com › Commodities" [ref=e382] [cursor=pointer]:
+                - /url: https://www.moneycontrol.com/commodity/mcx-gold-price/
+                - heading "Gold Price/Rate Live" [level=3] [ref=e383]
+                - generic [ref=e388]:
+                  - generic [ref=e390]: Moneycontrol.com
+                  - generic [ref=e392]: https://www.moneycontrol.com › Commodities
+              - button "About this result" [ref=e393] [cursor=pointer]:
+                - img [ref=e396]
+            - generic [ref=e399]:
+              - generic [ref=e400]:
+                - text: gold · Open.
+                - emphasis [ref=e401]: 150,112.00
+                - text: · Previous Close. 151,352.00 · Volume. 4,330.00 · Value (Lacs). 654,236.44 · High. 152,208.00 · Low. 149,742.00 · OI. 9,083.00 · OI Chg (Chg%).
+              - link "Read more" [ref=e402] [cursor=pointer]:
+                - /url: https://www.moneycontrol.com/commodity/mcx-gold-price/#:~:text=gold&text=Open,150%2C112.00&text=Previous%20Close,151%2C352.00&text=Volume,4%2C330.00&text=Value%20(Lacs),654%2C236.44&text=High,152%2C208.00&text=Low,149%2C742.00&text=OI,9%2C083.00&text=OI%20Chg%20(Chg%25)
+          - generic [ref=e407]:
+            - heading "People also ask" [level=2] [ref=e409]
+            - generic [ref=e410]:
+              - button "How much is a 22 carat gold today?" [ref=e416] [cursor=pointer]:
+                - generic [ref=e418]: How much is a 22 carat gold today?
+                - img [ref=e421]
+              - button "Is investing in gold safe?" [ref=e430] [cursor=pointer]:
+                - generic [ref=e432]: Is investing in gold safe?
+                - img [ref=e435]
+              - button "What is the price of 24k gold in India per gram?" [ref=e444] [cursor=pointer]:
+                - generic [ref=e446]: What is the price of 24k gold in India per gram?
+                - img [ref=e449]
+              - button "What is the highest price of gold in history?" [ref=e458] [cursor=pointer]:
+                - generic [ref=e460]: What is the highest price of gold in history?
+                - img [ref=e463]
+          - generic [ref=e468]:
+            - heading "Web results" [level=2] [ref=e469]
+            - generic [ref=e470]:
+              - generic [ref=e473]:
+                - link "Gold Rate Today in India – 24Kt ,22Kt & 18Kt Gold Price Tanishq https://www.tanishq.co.in › gold-rate" [ref=e475] [cursor=pointer]:
+                  - /url: https://www.tanishq.co.in/gold-rate.html?lang=en_IN
+                  - heading "Gold Rate Today in India – 24Kt ,22Kt & 18Kt Gold Price" [level=3] [ref=e476]
+                  - generic [ref=e481]:
+                    - generic [ref=e483]: Tanishq
+                    - generic [ref=e485]: https://www.tanishq.co.in › gold-rate
+                - button "About this result" [ref=e486] [cursor=pointer]:
+                  - img [ref=e489]
+              - generic [ref=e493]:
+                - text: Check
+                - emphasis [ref=e494]: today's gold rate in India for 24 carat, 22 carat & 18 carat gold
+                - text: . Get live gold prices daily with Tanishq's trusted gold rate updates. Explore gold rate
+          - generic [ref=e498]:
+            - generic [ref=e501]:
+              - link "Live Gold Price Chart Gold Price https://goldprice.org › live-gold-price" [ref=e503] [cursor=pointer]:
+                - /url: https://goldprice.org/live-gold-price.html
+                - heading "Live Gold Price Chart" [level=3] [ref=e504]
+                - generic [ref=e509]:
+                  - generic [ref=e511]: Gold Price
+                  - generic [ref=e513]: https://goldprice.org › live-gold-price
+              - button "About this result" [ref=e514] [cursor=pointer]:
+                - img [ref=e517]
+            - generic [ref=e521]:
+              - text: On this page you will find
+              - emphasis [ref=e522]: live gold prices
+              - text: . The live gold price is continuously updating, as gold prices are in a constant state of flux.
+          - generic [ref=e526]:
+            - generic [ref=e529]:
+              - 'link "Today Gold Rate: 22 & 24 Carat Gold Price in India Policybazaar https://www.policybazaar.com › gold-rate" [ref=e531] [cursor=pointer]':
+                - /url: https://www.policybazaar.com/gold-rate/
+                - 'heading "Today Gold Rate: 22 & 24 Carat Gold Price in India" [level=3] [ref=e532]'
+                - generic [ref=e537]:
+                  - generic [ref=e539]: Policybazaar
+                  - generic [ref=e541]: https://www.policybazaar.com › gold-rate
+              - button "About this result" [ref=e542] [cursor=pointer]:
+                - img [ref=e545]
+            - generic [ref=e548]:
+              - generic [ref=e549]:
+                - text: Gold Rates in India ; Gram, Today, Yesterday ;
+                - emphasis [ref=e550]: 1 Gram, ₹ 14,632
+                - text: ", ₹ 14,632 ; 8 Gram, ₹ 1,17,056, ₹ 1,17,056 ; 10 Gram, ₹ 1,46,320, ₹ 1,46,320 ; 12 Gram (1 Tola), ₹ 1, ..."
+              - link "Read more" [ref=e551] [cursor=pointer]:
+                - /url: https://www.policybazaar.com/gold-rate/#:~:text=Gold%20Rates%20in%20India&text=Gram,Yesterday&text=1%20Gram,%E2%82%B9%2014%2C632&text=8%20Gram,%E2%82%B9%201%2C17%2C056&text=10%20Gram,%E2%82%B9%201%2C46%2C320&text=12%20Gram%20(1%20Tola),%E2%82%B9%201%2C75%2C584
+          - generic [ref=e555]:
+            - generic [ref=e558]:
+              - link "Todays Gold Rate in Ahmedabad, 18, 22 & 24 ... Goodreturns https://www.goodreturns.in › Gold Rates" [ref=e560] [cursor=pointer]:
+                - /url: https://www.goodreturns.in/gold-rates/ahmedabad.html
+                - heading "Todays Gold Rate in Ahmedabad, 18, 22 & 24 ..." [level=3] [ref=e561]
+                - generic [ref=e566]:
+                  - generic [ref=e568]: Goodreturns
+                  - generic [ref=e570]: https://www.goodreturns.in › Gold Rates
+              - button "About this result" [ref=e571] [cursor=pointer]:
+                - img [ref=e574]
+            - generic [ref=e577]:
+              - generic [ref=e578]:
+                - text: Today's gold price in Ahmedabad stands at
+                - emphasis [ref=e579]: ₹15,103 per gram for 24 karat gold
+                - text: (99.9% purity), ₹13,840 per gram for 22 karat gold (91.6% purity), and ₹11,330 ...
+              - link "Read more" [ref=e580] [cursor=pointer]:
+                - /url: https://www.goodreturns.in/gold-rates/ahmedabad.html#:~:text=Today's%20gold%20price%20in%20Ahmedabad,karat%20gold%20(91.6%25%20purity)%2C%20and
+          - generic [ref=e584]:
+            - generic [ref=e587]:
+              - link "Live Gold Spot Price Chart BullionVault https://www.bullionvault.com › gold-price-chart" [ref=e589] [cursor=pointer]:
+                - /url: https://www.bullionvault.com/gold-price-chart.do
+                - heading "Live Gold Spot Price Chart" [level=3] [ref=e590]
+                - generic [ref=e595]:
+                  - generic [ref=e597]: BullionVault
+                  - generic [ref=e599]: https://www.bullionvault.com › gold-price-chart
+              - button "About this result" [ref=e600] [cursor=pointer]:
+                - img [ref=e603]
+            - generic [ref=e606]:
+              - generic [ref=e607]:
+                - text: BullionVault's gold price chart shows you the
+                - emphasis [ref=e608]: current price of gold in the professional gold bullion market
+                - text: . We give you the fastest updates online.
+              - link "Read more" [ref=e609] [cursor=pointer]:
+                - /url: https://www.bullionvault.com/gold-price-chart.do#:~:text=BullionVault's%20gold%20price%20chart%20shows,processed%20about%20every%2010%20seconds.
+          - generic [ref=e613]:
+            - generic [ref=e616]:
+              - link "Gold Rate in Gujarat - LIVE Price of 22 & 24 Carat ... Groww https://groww.in › Gold Rates" [ref=e618] [cursor=pointer]:
+                - /url: https://groww.in/gold-rates/gold-rate-today-in-gujarat
+                - heading "Gold Rate in Gujarat - LIVE Price of 22 & 24 Carat ..." [level=3] [ref=e619]
+                - generic [ref=e624]:
+                  - generic [ref=e626]: Groww
+                  - generic [ref=e628]: https://groww.in › Gold Rates
+              - button "About this result" [ref=e629] [cursor=pointer]:
+                - img [ref=e632]
+            - generic [ref=e636]:
+              - text: Check today's gold rate in Gujarat and also get
+              - emphasis [ref=e637]: current 22 & 24 Carat gold price for 1 grams to 10 grams in Gujarat
+              - text: along with historical price trends at ...
+          - generic [ref=e641]:
+            - generic [ref=e644]:
+              - link "Live Gold Spot Price | Price Charts per Ounce/Gram Monex Precious Metals https://www.monex.com › gold-prices" [ref=e646] [cursor=pointer]:
+                - /url: https://www.monex.com/gold-prices/?srsltid=AfmBOoraSgMRhaqqcXRZpLDnUR97DfPYqYDpNqnD_iO1MdqP2KBUFoJR
+                - heading "Live Gold Spot Price | Price Charts per Ounce/Gram" [level=3] [ref=e647]
+                - generic [ref=e652]:
+                  - generic [ref=e654]: Monex Precious Metals
+                  - generic [ref=e656]: https://www.monex.com › gold-prices
+              - button "About this result" [ref=e657] [cursor=pointer]:
+                - img [ref=e660]
+            - generic [ref=e663]:
+              - generic [ref=e664]:
+                - text: Live
+                - emphasis [ref=e665]: Gold
+                - text: Spot
+                - emphasis [ref=e666]: Prices
+                - text: ;
+                - emphasis [ref=e667]: Gold Prices
+                - text: Per Ounce, $4,615.00. down arrow. -16.00 ;
+                - emphasis [ref=e668]: Gold Prices
+                - text: Per Gram, $148.38. down arrow. -0.51 ;
+                - emphasis [ref=e669]: Gold Prices
+                - text: Per Kilo, $148,372.25.
+              - link "Read more" [ref=e670] [cursor=pointer]:
+                - /url: https://www.monex.com/gold-prices/?srsltid=AfmBOoraSgMRhaqqcXRZpLDnUR97DfPYqYDpNqnD_iO1MdqP2KBUFoJR#:~:text=Live%20Gold%20Spot%20Prices&text=Gold%20Prices%20Per%20Ounce,%2D16.00&text=Gold%20Prices%20Per%20Gram,%2D0.51&text=Gold%20Prices%20Per%20Kilo,%24148%2C372.25
+            - generic [ref=e673]:
+              - generic [ref=e674]:
+                - img "Rated 5.0 out of 5, (5) user reviews" [ref=e675]:
+                  - text: "5.0"
+                  - img [ref=e676]
+                  - text: (5)
+                - text: ·
+              - text: Free
+          - region "Ads" [ref=e682]:
+            - generic [ref=e683]:
+              - heading "Sponsored result" [level=2] [ref=e690]
+              - generic [ref=e691]:
+                - generic [ref=e703]:
+                  - generic [ref=e704]:
+                    - link "Live Gold Prices goldprice.cafe https://www.goldprice.cafe" [ref=e705] [cursor=pointer]:
+                      - /url: https://goldprice.cafe/
+                      - heading "Live Gold Prices" [level=3] [ref=e706]
+                      - generic [ref=e708]:
+                        - img [ref=e713]
+                        - generic [ref=e715]:
+                          - generic [ref=e717]: goldprice.cafe
+                          - generic [ref=e718]: https://www.goldprice.cafe
+                    - button "Why this ad?" [ref=e721] [cursor=pointer]:
+                      - img [ref=e723]
+                  - generic [ref=e728]:
+                    - text: Goldprice — Compare
+                    - emphasis [ref=e729]: gold
+                    - text: ", silver, oil, M2, CPI, Bitcoin and stock ratios in one dashboard."
+                - button "Hide sponsored result" [ref=e731] [cursor=pointer]:
+                  - separator [ref=e732]
+                  - generic [ref=e733]:
+                    - generic [ref=e734]: Hide sponsored result
+                    - img [ref=e736]
+        - generic [ref=e739]:
+          - generic [ref=e744]:
+            - heading "People also search for" [level=2] [ref=e746]
+            - generic [ref=e748]:
+              - generic [ref=e749]:
+                - link "Current price of gold in india" [ref=e753] [cursor=pointer]:
+                  - /url: /search?sca_esv=3b16fbb1763a23f5&q=Current+price+of+gold+in+india&sa=X&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQ1QJ6BAhFEAE
+                  - generic [ref=e754]:
+                    - generic [ref=e759]: Current price of gold in india
+                    - img [ref=e763]
+                - link "Current price of gold 24k" [ref=e768] [cursor=pointer]:
+                  - /url: /search?sca_esv=3b16fbb1763a23f5&q=Current+price+of+gold+24k&sa=X&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQ1QJ6BAhIEAE
+                  - generic [ref=e769]:
+                    - generic [ref=e774]: Current price of gold 24k
+                    - img [ref=e778]
+                - link "Current price of gold per gram" [ref=e783] [cursor=pointer]:
+                  - /url: /search?sca_esv=3b16fbb1763a23f5&q=Current+price+of+gold+per+gram&sa=X&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQ1QJ6BAhHEAE
+                  - generic [ref=e784]:
+                    - generic [ref=e789]: Current price of gold per gram
+                    - img [ref=e793]
+                - link "Today gold rate 22 carat" [ref=e798] [cursor=pointer]:
+                  - /url: /search?sca_esv=3b16fbb1763a23f5&q=Today+gold+rate+22+carat&sa=X&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQ1QJ6BAhGEAE
+                  - generic [ref=e799]:
+                    - generic [ref=e804]: Today gold rate 22 carat
+                    - img [ref=e808]
+              - generic [ref=e810]:
+                - link "24K gold price in India" [ref=e814] [cursor=pointer]:
+                  - /url: /search?sca_esv=3b16fbb1763a23f5&q=24K+gold+price+in+India&sa=X&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQ1QJ6BAhCEAE
+                  - generic [ref=e815]:
+                    - generic [ref=e820]: 24K gold price in India
+                    - img [ref=e824]
+                - link "Gold price live chart" [ref=e829] [cursor=pointer]:
+                  - /url: /search?sca_esv=3b16fbb1763a23f5&q=Gold+price+live+chart&sa=X&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQ1QJ6BAhBEAE
+                  - generic [ref=e830]:
+                    - generic [ref=e835]: Gold price live chart
+                    - img [ref=e839]
+                - link "1 gram gold rate in India today" [ref=e844] [cursor=pointer]:
+                  - /url: /search?sca_esv=3b16fbb1763a23f5&q=1+gram+gold+rate+in+India+today&sa=X&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQ1QJ6BAhEEAE
+                  - generic [ref=e845]:
+                    - generic [ref=e850]: 1 gram gold rate in India today
+                    - img [ref=e854]
+                - link "Gold rate today 24K Ahmedabad" [ref=e859] [cursor=pointer]:
+                  - /url: /search?sca_esv=3b16fbb1763a23f5&q=Gold+rate+today+24K+Ahmedabad&sa=X&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQ1QJ6BAhDEAE
+                  - generic [ref=e860]:
+                    - generic [ref=e865]: Gold rate today 24K Ahmedabad
+                    - img [ref=e869]
+          - navigation [ref=e871]:
+            - heading "Page navigation" [level=1] [ref=e872]
+            - text: "1"
+            - link "Page 2" [ref=e875] [cursor=pointer]:
+              - /url: /search?q=current+price+of+gold&sca_esv=3b16fbb1763a23f5&ei=1F33adzrFfXk2roPmP2AgQk&start=10&sa=N&sstk=Af77f_c8BMVKdJSFnwyam52uecl5C9AvLHHY4yV_xL6m_n9x8MLjzfqfxEUA68duw9Jr8WNnJOQEs7BQJr-hvA7tvOu7_CWqNAD4lg&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQ8tMDegQINxAE
+              - text: "2"
+            - link "Page 3" [ref=e877] [cursor=pointer]:
+              - /url: /search?q=current+price+of+gold&sca_esv=3b16fbb1763a23f5&ei=1F33adzrFfXk2roPmP2AgQk&start=20&sa=N&sstk=Af77f_c8BMVKdJSFnwyam52uecl5C9AvLHHY4yV_xL6m_n9x8MLjzfqfxEUA68duw9Jr8WNnJOQEs7BQJr-hvA7tvOu7_CWqNAD4lg&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQ8tMDegQINxAG
+              - text: "3"
+            - link "Page 4" [ref=e879] [cursor=pointer]:
+              - /url: /search?q=current+price+of+gold&sca_esv=3b16fbb1763a23f5&ei=1F33adzrFfXk2roPmP2AgQk&start=30&sa=N&sstk=Af77f_c8BMVKdJSFnwyam52uecl5C9AvLHHY4yV_xL6m_n9x8MLjzfqfxEUA68duw9Jr8WNnJOQEs7BQJr-hvA7tvOu7_CWqNAD4lg&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQ8tMDegQINxAI
+              - text: "4"
+            - link "Page 5" [ref=e881] [cursor=pointer]:
+              - /url: /search?q=current+price+of+gold&sca_esv=3b16fbb1763a23f5&ei=1F33adzrFfXk2roPmP2AgQk&start=40&sa=N&sstk=Af77f_c8BMVKdJSFnwyam52uecl5C9AvLHHY4yV_xL6m_n9x8MLjzfqfxEUA68duw9Jr8WNnJOQEs7BQJr-hvA7tvOu7_CWqNAD4lg&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQ8tMDegQINxAK
+              - text: "5"
+            - link "Page 6" [ref=e883] [cursor=pointer]:
+              - /url: /search?q=current+price+of+gold&sca_esv=3b16fbb1763a23f5&ei=1F33adzrFfXk2roPmP2AgQk&start=50&sa=N&sstk=Af77f_c8BMVKdJSFnwyam52uecl5C9AvLHHY4yV_xL6m_n9x8MLjzfqfxEUA68duw9Jr8WNnJOQEs7BQJr-hvA7tvOu7_CWqNAD4lg&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQ8tMDegQINxAM
+              - text: "6"
+            - link "Page 7" [ref=e885] [cursor=pointer]:
+              - /url: /search?q=current+price+of+gold&sca_esv=3b16fbb1763a23f5&ei=1F33adzrFfXk2roPmP2AgQk&start=60&sa=N&sstk=Af77f_c8BMVKdJSFnwyam52uecl5C9AvLHHY4yV_xL6m_n9x8MLjzfqfxEUA68duw9Jr8WNnJOQEs7BQJr-hvA7tvOu7_CWqNAD4lg&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQ8tMDegQINxAO
+              - text: "7"
+            - link "Page 8" [ref=e887] [cursor=pointer]:
+              - /url: /search?q=current+price+of+gold&sca_esv=3b16fbb1763a23f5&ei=1F33adzrFfXk2roPmP2AgQk&start=70&sa=N&sstk=Af77f_c8BMVKdJSFnwyam52uecl5C9AvLHHY4yV_xL6m_n9x8MLjzfqfxEUA68duw9Jr8WNnJOQEs7BQJr-hvA7tvOu7_CWqNAD4lg&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQ8tMDegQINxAQ
+              - text: "8"
+            - link "Page 9" [ref=e889] [cursor=pointer]:
+              - /url: /search?q=current+price+of+gold&sca_esv=3b16fbb1763a23f5&ei=1F33adzrFfXk2roPmP2AgQk&start=80&sa=N&sstk=Af77f_c8BMVKdJSFnwyam52uecl5C9AvLHHY4yV_xL6m_n9x8MLjzfqfxEUA68duw9Jr8WNnJOQEs7BQJr-hvA7tvOu7_CWqNAD4lg&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQ8tMDegQINxAS
+              - text: "9"
+            - link "Page 10" [ref=e891] [cursor=pointer]:
+              - /url: /search?q=current+price+of+gold&sca_esv=3b16fbb1763a23f5&ei=1F33adzrFfXk2roPmP2AgQk&start=90&sa=N&sstk=Af77f_c8BMVKdJSFnwyam52uecl5C9AvLHHY4yV_xL6m_n9x8MLjzfqfxEUA68duw9Jr8WNnJOQEs7BQJr-hvA7tvOu7_CWqNAD4lg&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQ8tMDegQINxAU
+              - text: "10"
+            - heading "Next" [level=2] [ref=e893]:
+              - link "Next" [ref=e894] [cursor=pointer]:
+                - /url: /search?q=current+price+of+gold&sca_esv=3b16fbb1763a23f5&ei=1F33adzrFfXk2roPmP2AgQk&start=10&sa=N&sstk=Af77f_c8BMVKdJSFnwyam52uecl5C9AvLHHY4yV_xL6m_n9x8MLjzfqfxEUA68duw9Jr8WNnJOQEs7BQJr-hvA7tvOu7_CWqNAD4lg&ved=2ahUKEwjcpeabrJ2UAxV1slYBHZg-IJAQ8NMDegQINxAW
+                - generic [ref=e896]: Next
+        - navigation
+    - contentinfo [ref=e897]:
+      - heading "Footer links" [level=1] [ref=e898]
+      - generic [ref=e902]:
+        - generic [ref=e904]:
+          - text: India
+          - generic [ref=e906]:
+            - button "363530, Gujarat - From your IP address" [ref=e908] [cursor=pointer]:
+              - generic [ref=e909]: 363530, Gujarat
+              - generic [ref=e911]:
+                - text: "-"
+                - generic [ref=e912]: From your IP address
+            - text: "-"
+            - button "Update location" [ref=e914] [cursor=pointer]: Update location
+        - generic [ref=e917]:
+          - link "Help" [ref=e918] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en-IN&fg=1
+          - link "Send feedback" [ref=e919] [cursor=pointer]:
+            - /url: "#"
+          - link "Privacy" [ref=e920] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en-IN&fg=1
+          - link "Terms" [ref=e921] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en-IN&fg=1
